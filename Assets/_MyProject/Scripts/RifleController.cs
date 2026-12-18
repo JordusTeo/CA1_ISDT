@@ -14,7 +14,7 @@ public class RifleController : MonoBehaviour
     [Header("Bullet Settings")]
     [SerializeField] private GameObject bulletPrefab;
 
-    [SerializeField] private float bulletSpeed = 50f;
+    [SerializeField] private float bulletSpeed = 200f;
 
     [SerializeField] private float fireCooldown = 0.2f;
 
