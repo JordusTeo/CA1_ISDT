@@ -40,6 +40,9 @@ public class EnemyHealth : MonoBehaviour
 
         currentHealth -= finalDamage;
 
+        // Calls the Vignette to tint red when the enemy is hit
+        DamageVignette.Instance.Flash();
+
         if (currentHealth <= 0f)
         {
             // Enemy dies and plays dying animation
