@@ -1981,6 +1981,14 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 2046616594}
     m_Modifications:
+    - target: {fileID: 1392789180164706969, guid: 6e8652b878465b24a95bb26839f8afae, type: 3}
+      propertyPath: m_UseGravity
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1392789180164706969, guid: 6e8652b878465b24a95bb26839f8afae, type: 3}
+      propertyPath: m_IsKinematic
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 1878343506815227938, guid: 6e8652b878465b24a95bb26839f8afae, type: 3}
       propertyPath: m_LocalPosition.x
       value: 0.095
@@ -2028,13 +2036,32 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 5215888534585711358, guid: 6e8652b878465b24a95bb26839f8afae, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 8924402707556554828}
   m_SourcePrefab: {fileID: 100100000, guid: 6e8652b878465b24a95bb26839f8afae, type: 3}
 --- !u!1 &8924402707556554827 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 5215888534585711358, guid: 6e8652b878465b24a95bb26839f8afae, type: 3}
   m_PrefabInstance: {fileID: 2558245282777103603}
   m_PrefabAsset: {fileID: 0}
+--- !u!114 &8924402707556554828
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8924402707556554827}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2aad9cc7b66fec249ac6beb5059b6e3c, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Bullet
+  damage: 25
+  lifetime: 3
+  bulletHoleOffset: 0.01
+  bulletholeGraphic: {fileID: 0}
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
   m_ObjectHideFlags: 0
