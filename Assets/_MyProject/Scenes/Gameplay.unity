@@ -1899,6 +1899,63 @@ MonoBehaviour:
   m_MinRegionArea: 2
   m_NavMeshData: {fileID: 23800000, guid: 74f89448a91183d4aa9a22835528dec8, type: 2}
   m_BuildHeightMesh: 0
+--- !u!1001 &2100768654
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: 1862677962012246218, guid: a6f78763265ae944baa6f387b33270a2, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -8.6168
+      objectReference: {fileID: 0}
+    - target: {fileID: 1862677962012246218, guid: a6f78763265ae944baa6f387b33270a2, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1862677962012246218, guid: a6f78763265ae944baa6f387b33270a2, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 10.85269
+      objectReference: {fileID: 0}
+    - target: {fileID: 1862677962012246218, guid: a6f78763265ae944baa6f387b33270a2, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 1862677962012246218, guid: a6f78763265ae944baa6f387b33270a2, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1862677962012246218, guid: a6f78763265ae944baa6f387b33270a2, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1862677962012246218, guid: a6f78763265ae944baa6f387b33270a2, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1862677962012246218, guid: a6f78763265ae944baa6f387b33270a2, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1862677962012246218, guid: a6f78763265ae944baa6f387b33270a2, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1862677962012246218, guid: a6f78763265ae944baa6f387b33270a2, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4849277278591887071, guid: a6f78763265ae944baa6f387b33270a2, type: 3}
+      propertyPath: m_Name
+      value: Officer
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: a6f78763265ae944baa6f387b33270a2, type: 3}
 --- !u!4 &1259303189127980822 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 1878343506815227938, guid: 6e8652b878465b24a95bb26839f8afae, type: 3}
@@ -2000,3 +2057,4 @@ SceneRoots:
   - {fileID: 689662030}
   - {fileID: 1743470287}
   - {fileID: 2046616594}
+  - {fileID: 2100768654}
